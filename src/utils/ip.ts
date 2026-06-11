@@ -4,7 +4,6 @@ const ipRoot = APP_CONFIG_IP_ROOT; // ip dev
 
 // Ip Chính => Mặc định dùng trong các useInitModel
 const ip3 = ipRoot + 'tcns'; // ip dev
-const ipBt = ipRoot + 'slink'; // ip dev Bài tập
 
 // Ip khác
 const ipNotif = ipRoot + 'notification'; // ip dev
@@ -29,7 +28,6 @@ const oneSignalClient = APP_CONFIG_ONE_SIGNAL_ID;
 export {
 	currentRole,
 	ip3,
-	ipBt,
 	ipCore,
 	ipNotif,
 	ipQldt,

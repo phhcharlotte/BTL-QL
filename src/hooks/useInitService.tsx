@@ -1,8 +1,8 @@
 import axios from '@/utils/axios';
-import { ipBt } from '@/utils/ip';
+import { ip3 } from '@/utils/ip';
 
 const useInitService = (url: string, ip?: string) => {
-	const finalIp = ip ?? ipBt;
+	const finalIp = ip ?? ip3;
 
 	const getService = (
 		payload: { page?: number; limit?: number; condition?: any },

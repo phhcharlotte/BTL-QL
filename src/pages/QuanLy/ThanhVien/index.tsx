@@ -8,6 +8,11 @@ import Form from './components/Form';
 const CauLacBoPage = () => {
 	const { getModel, page, limit, deleteModel, handleEdit, handleView } = useModel('quanly.thanhvien');
 
+	const roleMap: Record<string, string> = {
+		TRUONG_BAN: 'Trưởng ban',
+		PHO_TRUONG_BAN: 'Phó trưởng ban',
+	};
+
 	const columns: IColumn<ThanhVien.IRecord>[] = [
 		{
 			title: 'Họ Tên',
@@ -60,7 +65,7 @@ const CauLacBoPage = () => {
 			filterType: 'string',
 			sortable: false,
 			resizable: true,
-			render: (record) => record?.[0]?.vaiTroThanhVienBanBoPhan || '-',
+			render: (record) => roleMap[record?.[0]?.vaiTroThanhVienBanBoPhan] || '-',
 		},
 		{
 			title: 'Thao tác',
