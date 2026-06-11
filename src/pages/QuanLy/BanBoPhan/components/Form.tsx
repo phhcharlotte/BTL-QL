@@ -28,7 +28,7 @@ const FormBanBoPhan = (props: any) => {
 	};
 
 	return (
-		<Card title={(edit ? 'Chỉnh sửa ' : 'Thêm mới ') + title?.toLowerCase()}>
+		<Card title={(isView ? 'Xem chi tiết ' : edit ? 'Chỉnh sửa ' : 'Thêm mới ') + title?.toLowerCase()}>
 			<Form onFinish={onFinish} form={form} layout='vertical'>
 				<Form.Item name='cauLacBoId' label='Chọn câu lạc bộ' rules={[...rules.required, ...rules.text]}>
 					<Select
